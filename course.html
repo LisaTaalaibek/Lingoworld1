@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Курс языка - LingoWorld</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="container">
+        <a class="logo" href="index.html">LingoWorld</a>
+        <a class="back-link" href="languages.html">Назад к языкам</a>
+      </div>
+    </nav>
+
+    <main>
+      <div class="course-header" id="courseHeader">
+        <h1 id="courseTitle"></h1>
+        <p id="courseDesc"></p>
+      </div>
+
+      <section class="price-section">
+        <div class="container">
+          <div class="price-box" id="priceBox">
+            <div class="price-card free">
+              <h3>Бесплатный пробный урок</h3>
+              <div class="price">0 сом</div>
+              <ul>
+                <li>Введение в язык</li>
+                <li>Алфавит и произношение</li>
+                <li>Базовые фразы</li>
+                <li>Доступ сразу</li>
+              </ul>
+              <button class="btn-free" id="freeLessonBtn">
+                Начать бесплатный урок
+              </button>
+            </div>
+            <div class="price-card paid">
+              <h3>Полный курс</h3>
+              <div class="price" id="fullPrice"></div>
+              <ul>
+                <li>30+ полноценных уроков</li>
+                <li>Разговорная практика</li>
+                <li>Грамматика</li>
+                <li>Аудио и видео материалы</li>
+                <li>Сертификат об окончании</li>
+                <li>Поддержка преподавателя</li>
+              </ul>
+              <button class="btn-paid" id="buyCourseBtn">
+                Купить полный курс
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="free-lesson-section"
+        id="freeLessonSection"
+        style="display: none"
+      >
+        <div class="container">
+          <div class="lesson-box">
+            <h2>Бесплатный урок: Введение в язык</h2>
+            <div class="lesson-content" id="lessonContent"></div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="payment-section"
+        id="paymentSection"
+        style="display: none"
+      >
+        <div class="container">
+          <div class="payment-box">
+            <h2>Оплата курса</h2>
+            <p>После оплаты вам откроется полный доступ ко всем урокам</p>
+            <form id="paymentForm">
+              <div>
+                <label>Ваше имя</label>
+                <input type="text" id="payName" placeholder="Muhlisa" />
+              </div>
+              <div>
+                <label>Email адрес</label>
+                <input
+                  type="email"
+                  id="payEmail"
+                  placeholder="muhlisa@example.com"
+                />
+              </div>
+              <div>
+                <label>Номер карты</label>
+                <input
+                  type="text"
+                  id="cardNumber"
+                  placeholder="1234 5678 9012 3456"
+                />
+              </div>
+              <div class="row2">
+                <div>
+                  <label>Срок</label>
+                  <input type="text" id="cardDate" placeholder="MM/YY" />
+                </div>
+                <div>
+                  <label>CVV</label>
+                  <input type="text" id="cardCvv" placeholder="123" />
+                </div>
+              </div>
+              <button type="submit" class="btn-pay">Оплатить</button>
+              <div id="paymentMessage"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="full-course-section"
+        id="fullCourseSection"
+        style="display: none"
+      >
+        <div class="container">
+          <div class="course-box">
+            <h2>Полный курс</h2>
+            <p>Поздравляем! Вам открыт полный доступ к курсу.</p>
+            <div id="fullCourseContent"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>2026 LingoWorld. Все права защищены.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
